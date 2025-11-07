@@ -1,12 +1,21 @@
-<!DOCTYPE html><html lang="en"><head>
-    <script src="p5.js"></script>
-    <link rel="stylesheet" type="text/css" href="style.css">
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://pixijs.download/release/pixi.js"></script>
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+      }
+      canvas {
+        display: block;
+      }      
+    </style>
     <meta charset="utf-8">
     <title>Gravity for masses in regular polygons</title>
-
   </head>
   <body>
-    <script src="sketch.js"></script>
-  
-
-</body></html>
+    <script type="module" src="physics.js"></script>
+    <script type="module" src="sketch.js"></script>
+  </body>
+</html>
